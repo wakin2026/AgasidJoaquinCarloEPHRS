@@ -30,7 +30,7 @@ namespace AgasidJoaquinCarloEPHRS
             while (running)
             {
                 Console.Clear();
-                Console.WriteLine("=== Employee Payroll & HR Management ===");
+                Console.WriteLine("=== Employee Payroll & HR Management System ===");
                 Console.WriteLine("1. Create (Add Employee)");
                 Console.WriteLine("2. Read (View All Employees)");
                 Console.WriteLine("3. Update Employee");
