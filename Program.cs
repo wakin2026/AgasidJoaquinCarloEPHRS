@@ -30,7 +30,11 @@ namespace AgasidJoaquinCarloEPHRS
             while (running)
             {
                 Console.Clear();
+<<<<<<< HEAD
                 Console.WriteLine("=== EPHRS ===");
+=======
+                Console.WriteLine("=== Employee Payroll & HR Management System ===");
+>>>>>>> AgasidJoaquin
                 Console.WriteLine("1. Create (Add Employee)");
                 Console.WriteLine("2. Read (View All Employees)");
                 Console.WriteLine("3. Update Employee");
